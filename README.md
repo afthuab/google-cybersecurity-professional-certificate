@@ -16,7 +16,7 @@ This repo contains individual folders for each course in the Google Cybersecurit
 | 4 | [Tools of the Trade: Linux and SQL](./Course-04-Tools-of-the-Trade-Linux-and-SQL/README.md) | Completed |[View Certificate](https://coursera.org/share/d36fb26ba4a29cf6b3b87c4d26ef7e92) |
 | 5 | [Assets, Threats, and Vulnerabilities](./Course-05-Assets-Threats-and-Vulnerabilities/README.md) | Completed |[View Certificate](https://coursera.org/share/c4b7bb97b05e73a08f3d14e619464e70) |
 | 6 | [Sound the Alarm: Detection and Response](./Course-06-Sound-the-Alarm-Detection-and-Response/README.md) | Completed |[View Certificate](https://coursera.org/share/9c7babe6e20ce63da0b7d3c5d63572b1) |
-| 7 | Automate Cybersecurity Tasks with Python | in Progress |
-| 8 | Put It to Work: Prepare for Cybersecurity Jobs | Not started |
+| 7 | [Automate Cybersecurity Tasks with Python](./Course-07-Automate-Cybersecurity-Tasks-with-Python/README.md) | Completed |[View Certificate](https://coursera.org/share/02441caa4dec992b2064d40232f9e7b5) |
+| 8 | Put It to Work: Prepare for Cybersecurity Jobs | in Progress |
 | 9 | Accelerate Your Job Search with AI | Not started |
 
