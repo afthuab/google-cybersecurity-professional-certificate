@@ -18,4 +18,4 @@ This repo contains individual folders for each course in the Google Cybersecurit
 | 6 | [Sound the Alarm: Detection and Response](./Course-06-Sound-the-Alarm-Detection-and-Response/README.md) | Completed |[View Certificate](https://coursera.org/share/9c7babe6e20ce63da0b7d3c5d63572b1) |
 | 7 | [Automate Cybersecurity Tasks with Python](./Course-07-Automate-Cybersecurity-Tasks-with-Python/README.md) | Completed |[View Certificate](https://coursera.org/share/02441caa4dec992b2064d40232f9e7b5) |
 | 8 | [Put It to Work: Prepare for Cybersecurity Jobs](./Course-08-Put-It-To-Work-Prepare-for-Cybersecurity-Jobs/README.md) | Completed | [View Certificate](https://coursera.org/share/89316cb52b39481e115c12c49acfbe21) |
-| 9 | Accelerate Your Job Search with AI | in Progress |
+| 9 | [Accelerate Your Job Search with AI](./Course-09-Accelerate-Your-Job-Search-with-AI/README.md) | Completed |[View Certificate](https://coursera.org/share/052134936a8d497f0aab35886386c4d3)  
